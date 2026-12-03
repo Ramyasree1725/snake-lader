@@ -1,0 +1,5252 @@
+/* Extended Scoped Utility Classes (standalone, non-intrusive) */
+
+.arena-u-preset-001 {
+  --u-hue: 13;
+  --u-alpha: 0.23;
+  border-color: hsla(13, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(13, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-002 {
+  --u-hue: 26;
+  --u-alpha: 0.31;
+  border-color: hsla(26, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(26, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-003 {
+  --u-hue: 39;
+  --u-alpha: 0.39;
+  border-color: hsla(39, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(39, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-004 {
+  --u-hue: 52;
+  --u-alpha: 0.47;
+  border-color: hsla(52, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(52, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-005 {
+  --u-hue: 65;
+  --u-alpha: 0.55;
+  border-color: hsla(65, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(65, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-006 {
+  --u-hue: 78;
+  --u-alpha: 0.63;
+  border-color: hsla(78, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(78, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-007 {
+  --u-hue: 91;
+  --u-alpha: 0.71;
+  border-color: hsla(91, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(91, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-008 {
+  --u-hue: 104;
+  --u-alpha: 0.15;
+  border-color: hsla(104, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(104, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-009 {
+  --u-hue: 117;
+  --u-alpha: 0.23;
+  border-color: hsla(117, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(117, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-010 {
+  --u-hue: 130;
+  --u-alpha: 0.31;
+  border-color: hsla(130, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(130, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-011 {
+  --u-hue: 143;
+  --u-alpha: 0.39;
+  border-color: hsla(143, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(143, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-012 {
+  --u-hue: 156;
+  --u-alpha: 0.47;
+  border-color: hsla(156, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(156, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-013 {
+  --u-hue: 169;
+  --u-alpha: 0.55;
+  border-color: hsla(169, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(169, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-014 {
+  --u-hue: 182;
+  --u-alpha: 0.63;
+  border-color: hsla(182, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(182, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-015 {
+  --u-hue: 195;
+  --u-alpha: 0.71;
+  border-color: hsla(195, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(195, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-016 {
+  --u-hue: 208;
+  --u-alpha: 0.15;
+  border-color: hsla(208, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(208, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-017 {
+  --u-hue: 221;
+  --u-alpha: 0.23;
+  border-color: hsla(221, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(221, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-018 {
+  --u-hue: 234;
+  --u-alpha: 0.31;
+  border-color: hsla(234, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(234, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-019 {
+  --u-hue: 247;
+  --u-alpha: 0.39;
+  border-color: hsla(247, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(247, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-020 {
+  --u-hue: 260;
+  --u-alpha: 0.47;
+  border-color: hsla(260, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(260, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-021 {
+  --u-hue: 273;
+  --u-alpha: 0.55;
+  border-color: hsla(273, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(273, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-022 {
+  --u-hue: 286;
+  --u-alpha: 0.63;
+  border-color: hsla(286, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(286, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-023 {
+  --u-hue: 299;
+  --u-alpha: 0.71;
+  border-color: hsla(299, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(299, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-024 {
+  --u-hue: 312;
+  --u-alpha: 0.15;
+  border-color: hsla(312, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(312, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-025 {
+  --u-hue: 325;
+  --u-alpha: 0.23;
+  border-color: hsla(325, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(325, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-026 {
+  --u-hue: 338;
+  --u-alpha: 0.31;
+  border-color: hsla(338, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(338, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-027 {
+  --u-hue: 351;
+  --u-alpha: 0.39;
+  border-color: hsla(351, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(351, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-028 {
+  --u-hue: 4;
+  --u-alpha: 0.47;
+  border-color: hsla(4, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(4, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-029 {
+  --u-hue: 17;
+  --u-alpha: 0.55;
+  border-color: hsla(17, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(17, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-030 {
+  --u-hue: 30;
+  --u-alpha: 0.63;
+  border-color: hsla(30, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(30, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-031 {
+  --u-hue: 43;
+  --u-alpha: 0.71;
+  border-color: hsla(43, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(43, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-032 {
+  --u-hue: 56;
+  --u-alpha: 0.15;
+  border-color: hsla(56, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(56, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-033 {
+  --u-hue: 69;
+  --u-alpha: 0.23;
+  border-color: hsla(69, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(69, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-034 {
+  --u-hue: 82;
+  --u-alpha: 0.31;
+  border-color: hsla(82, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(82, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-035 {
+  --u-hue: 95;
+  --u-alpha: 0.39;
+  border-color: hsla(95, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(95, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-036 {
+  --u-hue: 108;
+  --u-alpha: 0.47;
+  border-color: hsla(108, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(108, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-037 {
+  --u-hue: 121;
+  --u-alpha: 0.55;
+  border-color: hsla(121, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(121, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-038 {
+  --u-hue: 134;
+  --u-alpha: 0.63;
+  border-color: hsla(134, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(134, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-039 {
+  --u-hue: 147;
+  --u-alpha: 0.71;
+  border-color: hsla(147, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(147, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-040 {
+  --u-hue: 160;
+  --u-alpha: 0.15;
+  border-color: hsla(160, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(160, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-041 {
+  --u-hue: 173;
+  --u-alpha: 0.23;
+  border-color: hsla(173, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(173, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-042 {
+  --u-hue: 186;
+  --u-alpha: 0.31;
+  border-color: hsla(186, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(186, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-043 {
+  --u-hue: 199;
+  --u-alpha: 0.39;
+  border-color: hsla(199, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(199, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-044 {
+  --u-hue: 212;
+  --u-alpha: 0.47;
+  border-color: hsla(212, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(212, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-045 {
+  --u-hue: 225;
+  --u-alpha: 0.55;
+  border-color: hsla(225, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(225, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-046 {
+  --u-hue: 238;
+  --u-alpha: 0.63;
+  border-color: hsla(238, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(238, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-047 {
+  --u-hue: 251;
+  --u-alpha: 0.71;
+  border-color: hsla(251, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(251, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-048 {
+  --u-hue: 264;
+  --u-alpha: 0.15;
+  border-color: hsla(264, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(264, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-049 {
+  --u-hue: 277;
+  --u-alpha: 0.23;
+  border-color: hsla(277, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(277, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-050 {
+  --u-hue: 290;
+  --u-alpha: 0.31;
+  border-color: hsla(290, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(290, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-051 {
+  --u-hue: 303;
+  --u-alpha: 0.39;
+  border-color: hsla(303, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(303, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-052 {
+  --u-hue: 316;
+  --u-alpha: 0.47;
+  border-color: hsla(316, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(316, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-053 {
+  --u-hue: 329;
+  --u-alpha: 0.55;
+  border-color: hsla(329, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(329, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-054 {
+  --u-hue: 342;
+  --u-alpha: 0.63;
+  border-color: hsla(342, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(342, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-055 {
+  --u-hue: 355;
+  --u-alpha: 0.71;
+  border-color: hsla(355, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(355, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-056 {
+  --u-hue: 8;
+  --u-alpha: 0.15;
+  border-color: hsla(8, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(8, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-057 {
+  --u-hue: 21;
+  --u-alpha: 0.23;
+  border-color: hsla(21, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(21, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-058 {
+  --u-hue: 34;
+  --u-alpha: 0.31;
+  border-color: hsla(34, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(34, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-059 {
+  --u-hue: 47;
+  --u-alpha: 0.39;
+  border-color: hsla(47, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(47, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-060 {
+  --u-hue: 60;
+  --u-alpha: 0.47;
+  border-color: hsla(60, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(60, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-061 {
+  --u-hue: 73;
+  --u-alpha: 0.55;
+  border-color: hsla(73, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(73, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-062 {
+  --u-hue: 86;
+  --u-alpha: 0.63;
+  border-color: hsla(86, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(86, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-063 {
+  --u-hue: 99;
+  --u-alpha: 0.71;
+  border-color: hsla(99, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(99, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-064 {
+  --u-hue: 112;
+  --u-alpha: 0.15;
+  border-color: hsla(112, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(112, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-065 {
+  --u-hue: 125;
+  --u-alpha: 0.23;
+  border-color: hsla(125, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(125, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-066 {
+  --u-hue: 138;
+  --u-alpha: 0.31;
+  border-color: hsla(138, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(138, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-067 {
+  --u-hue: 151;
+  --u-alpha: 0.39;
+  border-color: hsla(151, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(151, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-068 {
+  --u-hue: 164;
+  --u-alpha: 0.47;
+  border-color: hsla(164, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(164, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-069 {
+  --u-hue: 177;
+  --u-alpha: 0.55;
+  border-color: hsla(177, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(177, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-070 {
+  --u-hue: 190;
+  --u-alpha: 0.63;
+  border-color: hsla(190, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(190, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-071 {
+  --u-hue: 203;
+  --u-alpha: 0.71;
+  border-color: hsla(203, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(203, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-072 {
+  --u-hue: 216;
+  --u-alpha: 0.15;
+  border-color: hsla(216, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(216, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-073 {
+  --u-hue: 229;
+  --u-alpha: 0.23;
+  border-color: hsla(229, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(229, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-074 {
+  --u-hue: 242;
+  --u-alpha: 0.31;
+  border-color: hsla(242, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(242, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-075 {
+  --u-hue: 255;
+  --u-alpha: 0.39;
+  border-color: hsla(255, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(255, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-076 {
+  --u-hue: 268;
+  --u-alpha: 0.47;
+  border-color: hsla(268, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(268, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-077 {
+  --u-hue: 281;
+  --u-alpha: 0.55;
+  border-color: hsla(281, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(281, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-078 {
+  --u-hue: 294;
+  --u-alpha: 0.63;
+  border-color: hsla(294, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(294, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-079 {
+  --u-hue: 307;
+  --u-alpha: 0.71;
+  border-color: hsla(307, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(307, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-080 {
+  --u-hue: 320;
+  --u-alpha: 0.15;
+  border-color: hsla(320, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(320, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-081 {
+  --u-hue: 333;
+  --u-alpha: 0.23;
+  border-color: hsla(333, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(333, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-082 {
+  --u-hue: 346;
+  --u-alpha: 0.31;
+  border-color: hsla(346, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(346, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-083 {
+  --u-hue: 359;
+  --u-alpha: 0.39;
+  border-color: hsla(359, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(359, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-084 {
+  --u-hue: 12;
+  --u-alpha: 0.47;
+  border-color: hsla(12, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(12, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-085 {
+  --u-hue: 25;
+  --u-alpha: 0.55;
+  border-color: hsla(25, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(25, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-086 {
+  --u-hue: 38;
+  --u-alpha: 0.63;
+  border-color: hsla(38, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(38, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-087 {
+  --u-hue: 51;
+  --u-alpha: 0.71;
+  border-color: hsla(51, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(51, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-088 {
+  --u-hue: 64;
+  --u-alpha: 0.15;
+  border-color: hsla(64, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(64, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-089 {
+  --u-hue: 77;
+  --u-alpha: 0.23;
+  border-color: hsla(77, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(77, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-090 {
+  --u-hue: 90;
+  --u-alpha: 0.31;
+  border-color: hsla(90, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(90, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-091 {
+  --u-hue: 103;
+  --u-alpha: 0.39;
+  border-color: hsla(103, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(103, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-092 {
+  --u-hue: 116;
+  --u-alpha: 0.47;
+  border-color: hsla(116, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(116, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-093 {
+  --u-hue: 129;
+  --u-alpha: 0.55;
+  border-color: hsla(129, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(129, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-094 {
+  --u-hue: 142;
+  --u-alpha: 0.63;
+  border-color: hsla(142, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(142, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-095 {
+  --u-hue: 155;
+  --u-alpha: 0.71;
+  border-color: hsla(155, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(155, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-096 {
+  --u-hue: 168;
+  --u-alpha: 0.15;
+  border-color: hsla(168, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(168, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-097 {
+  --u-hue: 181;
+  --u-alpha: 0.23;
+  border-color: hsla(181, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(181, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-098 {
+  --u-hue: 194;
+  --u-alpha: 0.31;
+  border-color: hsla(194, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(194, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-099 {
+  --u-hue: 207;
+  --u-alpha: 0.39;
+  border-color: hsla(207, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(207, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-100 {
+  --u-hue: 220;
+  --u-alpha: 0.47;
+  border-color: hsla(220, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(220, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-101 {
+  --u-hue: 233;
+  --u-alpha: 0.55;
+  border-color: hsla(233, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(233, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-102 {
+  --u-hue: 246;
+  --u-alpha: 0.63;
+  border-color: hsla(246, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(246, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-103 {
+  --u-hue: 259;
+  --u-alpha: 0.71;
+  border-color: hsla(259, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(259, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-104 {
+  --u-hue: 272;
+  --u-alpha: 0.15;
+  border-color: hsla(272, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(272, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-105 {
+  --u-hue: 285;
+  --u-alpha: 0.23;
+  border-color: hsla(285, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(285, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-106 {
+  --u-hue: 298;
+  --u-alpha: 0.31;
+  border-color: hsla(298, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(298, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-107 {
+  --u-hue: 311;
+  --u-alpha: 0.39;
+  border-color: hsla(311, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(311, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-108 {
+  --u-hue: 324;
+  --u-alpha: 0.47;
+  border-color: hsla(324, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(324, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-109 {
+  --u-hue: 337;
+  --u-alpha: 0.55;
+  border-color: hsla(337, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(337, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-110 {
+  --u-hue: 350;
+  --u-alpha: 0.63;
+  border-color: hsla(350, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(350, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-111 {
+  --u-hue: 3;
+  --u-alpha: 0.71;
+  border-color: hsla(3, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(3, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-112 {
+  --u-hue: 16;
+  --u-alpha: 0.15;
+  border-color: hsla(16, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(16, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-113 {
+  --u-hue: 29;
+  --u-alpha: 0.23;
+  border-color: hsla(29, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(29, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-114 {
+  --u-hue: 42;
+  --u-alpha: 0.31;
+  border-color: hsla(42, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(42, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-115 {
+  --u-hue: 55;
+  --u-alpha: 0.39;
+  border-color: hsla(55, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(55, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-116 {
+  --u-hue: 68;
+  --u-alpha: 0.47;
+  border-color: hsla(68, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(68, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-117 {
+  --u-hue: 81;
+  --u-alpha: 0.55;
+  border-color: hsla(81, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(81, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-118 {
+  --u-hue: 94;
+  --u-alpha: 0.63;
+  border-color: hsla(94, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(94, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-119 {
+  --u-hue: 107;
+  --u-alpha: 0.71;
+  border-color: hsla(107, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(107, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-120 {
+  --u-hue: 120;
+  --u-alpha: 0.15;
+  border-color: hsla(120, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(120, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-121 {
+  --u-hue: 133;
+  --u-alpha: 0.23;
+  border-color: hsla(133, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(133, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-122 {
+  --u-hue: 146;
+  --u-alpha: 0.31;
+  border-color: hsla(146, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(146, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-123 {
+  --u-hue: 159;
+  --u-alpha: 0.39;
+  border-color: hsla(159, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(159, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-124 {
+  --u-hue: 172;
+  --u-alpha: 0.47;
+  border-color: hsla(172, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(172, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-125 {
+  --u-hue: 185;
+  --u-alpha: 0.55;
+  border-color: hsla(185, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(185, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-126 {
+  --u-hue: 198;
+  --u-alpha: 0.63;
+  border-color: hsla(198, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(198, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-127 {
+  --u-hue: 211;
+  --u-alpha: 0.71;
+  border-color: hsla(211, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(211, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-128 {
+  --u-hue: 224;
+  --u-alpha: 0.15;
+  border-color: hsla(224, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(224, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-129 {
+  --u-hue: 237;
+  --u-alpha: 0.23;
+  border-color: hsla(237, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(237, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-130 {
+  --u-hue: 250;
+  --u-alpha: 0.31;
+  border-color: hsla(250, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(250, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-131 {
+  --u-hue: 263;
+  --u-alpha: 0.39;
+  border-color: hsla(263, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(263, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-132 {
+  --u-hue: 276;
+  --u-alpha: 0.47;
+  border-color: hsla(276, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(276, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-133 {
+  --u-hue: 289;
+  --u-alpha: 0.55;
+  border-color: hsla(289, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(289, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-134 {
+  --u-hue: 302;
+  --u-alpha: 0.63;
+  border-color: hsla(302, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(302, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-135 {
+  --u-hue: 315;
+  --u-alpha: 0.71;
+  border-color: hsla(315, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(315, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-136 {
+  --u-hue: 328;
+  --u-alpha: 0.15;
+  border-color: hsla(328, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(328, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-137 {
+  --u-hue: 341;
+  --u-alpha: 0.23;
+  border-color: hsla(341, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(341, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-138 {
+  --u-hue: 354;
+  --u-alpha: 0.31;
+  border-color: hsla(354, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(354, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-139 {
+  --u-hue: 7;
+  --u-alpha: 0.39;
+  border-color: hsla(7, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(7, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-140 {
+  --u-hue: 20;
+  --u-alpha: 0.47;
+  border-color: hsla(20, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(20, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-141 {
+  --u-hue: 33;
+  --u-alpha: 0.55;
+  border-color: hsla(33, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(33, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-142 {
+  --u-hue: 46;
+  --u-alpha: 0.63;
+  border-color: hsla(46, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(46, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-143 {
+  --u-hue: 59;
+  --u-alpha: 0.71;
+  border-color: hsla(59, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(59, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-144 {
+  --u-hue: 72;
+  --u-alpha: 0.15;
+  border-color: hsla(72, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(72, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-145 {
+  --u-hue: 85;
+  --u-alpha: 0.23;
+  border-color: hsla(85, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(85, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-146 {
+  --u-hue: 98;
+  --u-alpha: 0.31;
+  border-color: hsla(98, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(98, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-147 {
+  --u-hue: 111;
+  --u-alpha: 0.39;
+  border-color: hsla(111, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(111, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-148 {
+  --u-hue: 124;
+  --u-alpha: 0.47;
+  border-color: hsla(124, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(124, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-149 {
+  --u-hue: 137;
+  --u-alpha: 0.55;
+  border-color: hsla(137, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(137, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-150 {
+  --u-hue: 150;
+  --u-alpha: 0.63;
+  border-color: hsla(150, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(150, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-151 {
+  --u-hue: 163;
+  --u-alpha: 0.71;
+  border-color: hsla(163, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(163, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-152 {
+  --u-hue: 176;
+  --u-alpha: 0.15;
+  border-color: hsla(176, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(176, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-153 {
+  --u-hue: 189;
+  --u-alpha: 0.23;
+  border-color: hsla(189, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(189, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-154 {
+  --u-hue: 202;
+  --u-alpha: 0.31;
+  border-color: hsla(202, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(202, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-155 {
+  --u-hue: 215;
+  --u-alpha: 0.39;
+  border-color: hsla(215, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(215, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-156 {
+  --u-hue: 228;
+  --u-alpha: 0.47;
+  border-color: hsla(228, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(228, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-157 {
+  --u-hue: 241;
+  --u-alpha: 0.55;
+  border-color: hsla(241, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(241, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-158 {
+  --u-hue: 254;
+  --u-alpha: 0.63;
+  border-color: hsla(254, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(254, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-159 {
+  --u-hue: 267;
+  --u-alpha: 0.71;
+  border-color: hsla(267, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(267, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-160 {
+  --u-hue: 280;
+  --u-alpha: 0.15;
+  border-color: hsla(280, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(280, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-161 {
+  --u-hue: 293;
+  --u-alpha: 0.23;
+  border-color: hsla(293, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(293, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-162 {
+  --u-hue: 306;
+  --u-alpha: 0.31;
+  border-color: hsla(306, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(306, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-163 {
+  --u-hue: 319;
+  --u-alpha: 0.39;
+  border-color: hsla(319, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(319, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-164 {
+  --u-hue: 332;
+  --u-alpha: 0.47;
+  border-color: hsla(332, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(332, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-165 {
+  --u-hue: 345;
+  --u-alpha: 0.55;
+  border-color: hsla(345, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(345, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-166 {
+  --u-hue: 358;
+  --u-alpha: 0.63;
+  border-color: hsla(358, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(358, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-167 {
+  --u-hue: 11;
+  --u-alpha: 0.71;
+  border-color: hsla(11, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(11, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-168 {
+  --u-hue: 24;
+  --u-alpha: 0.15;
+  border-color: hsla(24, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(24, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-169 {
+  --u-hue: 37;
+  --u-alpha: 0.23;
+  border-color: hsla(37, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(37, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-170 {
+  --u-hue: 50;
+  --u-alpha: 0.31;
+  border-color: hsla(50, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(50, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-171 {
+  --u-hue: 63;
+  --u-alpha: 0.39;
+  border-color: hsla(63, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(63, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-172 {
+  --u-hue: 76;
+  --u-alpha: 0.47;
+  border-color: hsla(76, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(76, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-173 {
+  --u-hue: 89;
+  --u-alpha: 0.55;
+  border-color: hsla(89, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(89, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-174 {
+  --u-hue: 102;
+  --u-alpha: 0.63;
+  border-color: hsla(102, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(102, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-175 {
+  --u-hue: 115;
+  --u-alpha: 0.71;
+  border-color: hsla(115, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(115, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-176 {
+  --u-hue: 128;
+  --u-alpha: 0.15;
+  border-color: hsla(128, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(128, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-177 {
+  --u-hue: 141;
+  --u-alpha: 0.23;
+  border-color: hsla(141, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(141, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-178 {
+  --u-hue: 154;
+  --u-alpha: 0.31;
+  border-color: hsla(154, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(154, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-179 {
+  --u-hue: 167;
+  --u-alpha: 0.39;
+  border-color: hsla(167, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(167, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-180 {
+  --u-hue: 180;
+  --u-alpha: 0.47;
+  border-color: hsla(180, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(180, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-181 {
+  --u-hue: 193;
+  --u-alpha: 0.55;
+  border-color: hsla(193, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(193, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-182 {
+  --u-hue: 206;
+  --u-alpha: 0.63;
+  border-color: hsla(206, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(206, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-183 {
+  --u-hue: 219;
+  --u-alpha: 0.71;
+  border-color: hsla(219, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(219, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-184 {
+  --u-hue: 232;
+  --u-alpha: 0.15;
+  border-color: hsla(232, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(232, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-185 {
+  --u-hue: 245;
+  --u-alpha: 0.23;
+  border-color: hsla(245, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(245, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-186 {
+  --u-hue: 258;
+  --u-alpha: 0.31;
+  border-color: hsla(258, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(258, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-187 {
+  --u-hue: 271;
+  --u-alpha: 0.39;
+  border-color: hsla(271, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(271, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-188 {
+  --u-hue: 284;
+  --u-alpha: 0.47;
+  border-color: hsla(284, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(284, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-189 {
+  --u-hue: 297;
+  --u-alpha: 0.55;
+  border-color: hsla(297, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(297, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-190 {
+  --u-hue: 310;
+  --u-alpha: 0.63;
+  border-color: hsla(310, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(310, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-191 {
+  --u-hue: 323;
+  --u-alpha: 0.71;
+  border-color: hsla(323, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(323, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-192 {
+  --u-hue: 336;
+  --u-alpha: 0.15;
+  border-color: hsla(336, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(336, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-193 {
+  --u-hue: 349;
+  --u-alpha: 0.23;
+  border-color: hsla(349, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(349, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-194 {
+  --u-hue: 2;
+  --u-alpha: 0.31;
+  border-color: hsla(2, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(2, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-195 {
+  --u-hue: 15;
+  --u-alpha: 0.39;
+  border-color: hsla(15, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(15, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-196 {
+  --u-hue: 28;
+  --u-alpha: 0.47;
+  border-color: hsla(28, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(28, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-197 {
+  --u-hue: 41;
+  --u-alpha: 0.55;
+  border-color: hsla(41, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(41, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-198 {
+  --u-hue: 54;
+  --u-alpha: 0.63;
+  border-color: hsla(54, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(54, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-199 {
+  --u-hue: 67;
+  --u-alpha: 0.71;
+  border-color: hsla(67, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(67, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-200 {
+  --u-hue: 80;
+  --u-alpha: 0.15;
+  border-color: hsla(80, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(80, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-201 {
+  --u-hue: 93;
+  --u-alpha: 0.23;
+  border-color: hsla(93, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(93, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-202 {
+  --u-hue: 106;
+  --u-alpha: 0.31;
+  border-color: hsla(106, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(106, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-203 {
+  --u-hue: 119;
+  --u-alpha: 0.39;
+  border-color: hsla(119, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(119, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-204 {
+  --u-hue: 132;
+  --u-alpha: 0.47;
+  border-color: hsla(132, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(132, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-205 {
+  --u-hue: 145;
+  --u-alpha: 0.55;
+  border-color: hsla(145, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(145, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-206 {
+  --u-hue: 158;
+  --u-alpha: 0.63;
+  border-color: hsla(158, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(158, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-207 {
+  --u-hue: 171;
+  --u-alpha: 0.71;
+  border-color: hsla(171, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(171, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-208 {
+  --u-hue: 184;
+  --u-alpha: 0.15;
+  border-color: hsla(184, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(184, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-209 {
+  --u-hue: 197;
+  --u-alpha: 0.23;
+  border-color: hsla(197, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(197, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-210 {
+  --u-hue: 210;
+  --u-alpha: 0.31;
+  border-color: hsla(210, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(210, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-211 {
+  --u-hue: 223;
+  --u-alpha: 0.39;
+  border-color: hsla(223, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(223, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-212 {
+  --u-hue: 236;
+  --u-alpha: 0.47;
+  border-color: hsla(236, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(236, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-213 {
+  --u-hue: 249;
+  --u-alpha: 0.55;
+  border-color: hsla(249, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(249, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-214 {
+  --u-hue: 262;
+  --u-alpha: 0.63;
+  border-color: hsla(262, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(262, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-215 {
+  --u-hue: 275;
+  --u-alpha: 0.71;
+  border-color: hsla(275, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(275, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-216 {
+  --u-hue: 288;
+  --u-alpha: 0.15;
+  border-color: hsla(288, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(288, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-217 {
+  --u-hue: 301;
+  --u-alpha: 0.23;
+  border-color: hsla(301, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(301, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-218 {
+  --u-hue: 314;
+  --u-alpha: 0.31;
+  border-color: hsla(314, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(314, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-219 {
+  --u-hue: 327;
+  --u-alpha: 0.39;
+  border-color: hsla(327, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(327, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-220 {
+  --u-hue: 340;
+  --u-alpha: 0.47;
+  border-color: hsla(340, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(340, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-221 {
+  --u-hue: 353;
+  --u-alpha: 0.55;
+  border-color: hsla(353, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(353, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-222 {
+  --u-hue: 6;
+  --u-alpha: 0.63;
+  border-color: hsla(6, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(6, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-223 {
+  --u-hue: 19;
+  --u-alpha: 0.71;
+  border-color: hsla(19, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(19, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-224 {
+  --u-hue: 32;
+  --u-alpha: 0.15;
+  border-color: hsla(32, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(32, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-225 {
+  --u-hue: 45;
+  --u-alpha: 0.23;
+  border-color: hsla(45, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(45, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-226 {
+  --u-hue: 58;
+  --u-alpha: 0.31;
+  border-color: hsla(58, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(58, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-227 {
+  --u-hue: 71;
+  --u-alpha: 0.39;
+  border-color: hsla(71, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(71, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-228 {
+  --u-hue: 84;
+  --u-alpha: 0.47;
+  border-color: hsla(84, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(84, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-229 {
+  --u-hue: 97;
+  --u-alpha: 0.55;
+  border-color: hsla(97, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(97, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-230 {
+  --u-hue: 110;
+  --u-alpha: 0.63;
+  border-color: hsla(110, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(110, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-231 {
+  --u-hue: 123;
+  --u-alpha: 0.71;
+  border-color: hsla(123, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(123, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-232 {
+  --u-hue: 136;
+  --u-alpha: 0.15;
+  border-color: hsla(136, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(136, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-233 {
+  --u-hue: 149;
+  --u-alpha: 0.23;
+  border-color: hsla(149, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(149, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-234 {
+  --u-hue: 162;
+  --u-alpha: 0.31;
+  border-color: hsla(162, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(162, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-235 {
+  --u-hue: 175;
+  --u-alpha: 0.39;
+  border-color: hsla(175, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(175, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-236 {
+  --u-hue: 188;
+  --u-alpha: 0.47;
+  border-color: hsla(188, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(188, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-237 {
+  --u-hue: 201;
+  --u-alpha: 0.55;
+  border-color: hsla(201, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(201, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-238 {
+  --u-hue: 214;
+  --u-alpha: 0.63;
+  border-color: hsla(214, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(214, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-239 {
+  --u-hue: 227;
+  --u-alpha: 0.71;
+  border-color: hsla(227, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(227, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-240 {
+  --u-hue: 240;
+  --u-alpha: 0.15;
+  border-color: hsla(240, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(240, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-241 {
+  --u-hue: 253;
+  --u-alpha: 0.23;
+  border-color: hsla(253, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(253, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-242 {
+  --u-hue: 266;
+  --u-alpha: 0.31;
+  border-color: hsla(266, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(266, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-243 {
+  --u-hue: 279;
+  --u-alpha: 0.39;
+  border-color: hsla(279, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(279, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-244 {
+  --u-hue: 292;
+  --u-alpha: 0.47;
+  border-color: hsla(292, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(292, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-245 {
+  --u-hue: 305;
+  --u-alpha: 0.55;
+  border-color: hsla(305, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(305, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-246 {
+  --u-hue: 318;
+  --u-alpha: 0.63;
+  border-color: hsla(318, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(318, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-247 {
+  --u-hue: 331;
+  --u-alpha: 0.71;
+  border-color: hsla(331, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(331, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-248 {
+  --u-hue: 344;
+  --u-alpha: 0.15;
+  border-color: hsla(344, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(344, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-249 {
+  --u-hue: 357;
+  --u-alpha: 0.23;
+  border-color: hsla(357, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(357, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-250 {
+  --u-hue: 10;
+  --u-alpha: 0.31;
+  border-color: hsla(10, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(10, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-251 {
+  --u-hue: 23;
+  --u-alpha: 0.39;
+  border-color: hsla(23, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(23, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-252 {
+  --u-hue: 36;
+  --u-alpha: 0.47;
+  border-color: hsla(36, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(36, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-253 {
+  --u-hue: 49;
+  --u-alpha: 0.55;
+  border-color: hsla(49, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(49, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-254 {
+  --u-hue: 62;
+  --u-alpha: 0.63;
+  border-color: hsla(62, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(62, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-255 {
+  --u-hue: 75;
+  --u-alpha: 0.71;
+  border-color: hsla(75, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(75, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-256 {
+  --u-hue: 88;
+  --u-alpha: 0.15;
+  border-color: hsla(88, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(88, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-257 {
+  --u-hue: 101;
+  --u-alpha: 0.23;
+  border-color: hsla(101, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(101, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-258 {
+  --u-hue: 114;
+  --u-alpha: 0.31;
+  border-color: hsla(114, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(114, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-259 {
+  --u-hue: 127;
+  --u-alpha: 0.39;
+  border-color: hsla(127, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(127, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-260 {
+  --u-hue: 140;
+  --u-alpha: 0.47;
+  border-color: hsla(140, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(140, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-261 {
+  --u-hue: 153;
+  --u-alpha: 0.55;
+  border-color: hsla(153, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(153, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-262 {
+  --u-hue: 166;
+  --u-alpha: 0.63;
+  border-color: hsla(166, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(166, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-263 {
+  --u-hue: 179;
+  --u-alpha: 0.71;
+  border-color: hsla(179, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(179, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-264 {
+  --u-hue: 192;
+  --u-alpha: 0.15;
+  border-color: hsla(192, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(192, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-265 {
+  --u-hue: 205;
+  --u-alpha: 0.23;
+  border-color: hsla(205, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(205, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-266 {
+  --u-hue: 218;
+  --u-alpha: 0.31;
+  border-color: hsla(218, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(218, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-267 {
+  --u-hue: 231;
+  --u-alpha: 0.39;
+  border-color: hsla(231, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(231, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-268 {
+  --u-hue: 244;
+  --u-alpha: 0.47;
+  border-color: hsla(244, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(244, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-269 {
+  --u-hue: 257;
+  --u-alpha: 0.55;
+  border-color: hsla(257, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(257, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-270 {
+  --u-hue: 270;
+  --u-alpha: 0.63;
+  border-color: hsla(270, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(270, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-271 {
+  --u-hue: 283;
+  --u-alpha: 0.71;
+  border-color: hsla(283, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(283, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-272 {
+  --u-hue: 296;
+  --u-alpha: 0.15;
+  border-color: hsla(296, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(296, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-273 {
+  --u-hue: 309;
+  --u-alpha: 0.23;
+  border-color: hsla(309, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(309, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-274 {
+  --u-hue: 322;
+  --u-alpha: 0.31;
+  border-color: hsla(322, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(322, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-275 {
+  --u-hue: 335;
+  --u-alpha: 0.39;
+  border-color: hsla(335, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(335, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-276 {
+  --u-hue: 348;
+  --u-alpha: 0.47;
+  border-color: hsla(348, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(348, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-277 {
+  --u-hue: 1;
+  --u-alpha: 0.55;
+  border-color: hsla(1, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(1, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-278 {
+  --u-hue: 14;
+  --u-alpha: 0.63;
+  border-color: hsla(14, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(14, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-279 {
+  --u-hue: 27;
+  --u-alpha: 0.71;
+  border-color: hsla(27, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(27, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-280 {
+  --u-hue: 40;
+  --u-alpha: 0.15;
+  border-color: hsla(40, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(40, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-281 {
+  --u-hue: 53;
+  --u-alpha: 0.23;
+  border-color: hsla(53, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(53, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-282 {
+  --u-hue: 66;
+  --u-alpha: 0.31;
+  border-color: hsla(66, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(66, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-283 {
+  --u-hue: 79;
+  --u-alpha: 0.39;
+  border-color: hsla(79, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(79, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-284 {
+  --u-hue: 92;
+  --u-alpha: 0.47;
+  border-color: hsla(92, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(92, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-285 {
+  --u-hue: 105;
+  --u-alpha: 0.55;
+  border-color: hsla(105, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(105, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-286 {
+  --u-hue: 118;
+  --u-alpha: 0.63;
+  border-color: hsla(118, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(118, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-287 {
+  --u-hue: 131;
+  --u-alpha: 0.71;
+  border-color: hsla(131, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(131, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-288 {
+  --u-hue: 144;
+  --u-alpha: 0.15;
+  border-color: hsla(144, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(144, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-289 {
+  --u-hue: 157;
+  --u-alpha: 0.23;
+  border-color: hsla(157, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(157, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-290 {
+  --u-hue: 170;
+  --u-alpha: 0.31;
+  border-color: hsla(170, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(170, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-291 {
+  --u-hue: 183;
+  --u-alpha: 0.39;
+  border-color: hsla(183, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(183, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-292 {
+  --u-hue: 196;
+  --u-alpha: 0.47;
+  border-color: hsla(196, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(196, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-293 {
+  --u-hue: 209;
+  --u-alpha: 0.55;
+  border-color: hsla(209, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(209, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-294 {
+  --u-hue: 222;
+  --u-alpha: 0.63;
+  border-color: hsla(222, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(222, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-295 {
+  --u-hue: 235;
+  --u-alpha: 0.71;
+  border-color: hsla(235, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(235, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-296 {
+  --u-hue: 248;
+  --u-alpha: 0.15;
+  border-color: hsla(248, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(248, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-297 {
+  --u-hue: 261;
+  --u-alpha: 0.23;
+  border-color: hsla(261, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(261, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-298 {
+  --u-hue: 274;
+  --u-alpha: 0.31;
+  border-color: hsla(274, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(274, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-299 {
+  --u-hue: 287;
+  --u-alpha: 0.39;
+  border-color: hsla(287, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(287, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-300 {
+  --u-hue: 300;
+  --u-alpha: 0.47;
+  border-color: hsla(300, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(300, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-301 {
+  --u-hue: 313;
+  --u-alpha: 0.55;
+  border-color: hsla(313, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(313, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-302 {
+  --u-hue: 326;
+  --u-alpha: 0.63;
+  border-color: hsla(326, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(326, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-303 {
+  --u-hue: 339;
+  --u-alpha: 0.71;
+  border-color: hsla(339, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(339, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-304 {
+  --u-hue: 352;
+  --u-alpha: 0.15;
+  border-color: hsla(352, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(352, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-305 {
+  --u-hue: 5;
+  --u-alpha: 0.23;
+  border-color: hsla(5, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(5, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-306 {
+  --u-hue: 18;
+  --u-alpha: 0.31;
+  border-color: hsla(18, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(18, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-307 {
+  --u-hue: 31;
+  --u-alpha: 0.39;
+  border-color: hsla(31, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(31, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-308 {
+  --u-hue: 44;
+  --u-alpha: 0.47;
+  border-color: hsla(44, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(44, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-309 {
+  --u-hue: 57;
+  --u-alpha: 0.55;
+  border-color: hsla(57, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(57, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-310 {
+  --u-hue: 70;
+  --u-alpha: 0.63;
+  border-color: hsla(70, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(70, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-311 {
+  --u-hue: 83;
+  --u-alpha: 0.71;
+  border-color: hsla(83, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(83, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-312 {
+  --u-hue: 96;
+  --u-alpha: 0.15;
+  border-color: hsla(96, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(96, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-313 {
+  --u-hue: 109;
+  --u-alpha: 0.23;
+  border-color: hsla(109, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(109, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-314 {
+  --u-hue: 122;
+  --u-alpha: 0.31;
+  border-color: hsla(122, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(122, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-315 {
+  --u-hue: 135;
+  --u-alpha: 0.39;
+  border-color: hsla(135, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(135, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-316 {
+  --u-hue: 148;
+  --u-alpha: 0.47;
+  border-color: hsla(148, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(148, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-317 {
+  --u-hue: 161;
+  --u-alpha: 0.55;
+  border-color: hsla(161, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(161, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-318 {
+  --u-hue: 174;
+  --u-alpha: 0.63;
+  border-color: hsla(174, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(174, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-319 {
+  --u-hue: 187;
+  --u-alpha: 0.71;
+  border-color: hsla(187, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(187, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-320 {
+  --u-hue: 200;
+  --u-alpha: 0.15;
+  border-color: hsla(200, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(200, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-321 {
+  --u-hue: 213;
+  --u-alpha: 0.23;
+  border-color: hsla(213, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(213, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-322 {
+  --u-hue: 226;
+  --u-alpha: 0.31;
+  border-color: hsla(226, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(226, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-323 {
+  --u-hue: 239;
+  --u-alpha: 0.39;
+  border-color: hsla(239, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(239, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-324 {
+  --u-hue: 252;
+  --u-alpha: 0.47;
+  border-color: hsla(252, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(252, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-325 {
+  --u-hue: 265;
+  --u-alpha: 0.55;
+  border-color: hsla(265, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(265, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-326 {
+  --u-hue: 278;
+  --u-alpha: 0.63;
+  border-color: hsla(278, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(278, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-327 {
+  --u-hue: 291;
+  --u-alpha: 0.71;
+  border-color: hsla(291, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(291, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-328 {
+  --u-hue: 304;
+  --u-alpha: 0.15;
+  border-color: hsla(304, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(304, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-329 {
+  --u-hue: 317;
+  --u-alpha: 0.23;
+  border-color: hsla(317, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(317, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-330 {
+  --u-hue: 330;
+  --u-alpha: 0.31;
+  border-color: hsla(330, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(330, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-331 {
+  --u-hue: 343;
+  --u-alpha: 0.39;
+  border-color: hsla(343, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(343, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-332 {
+  --u-hue: 356;
+  --u-alpha: 0.47;
+  border-color: hsla(356, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(356, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-333 {
+  --u-hue: 9;
+  --u-alpha: 0.55;
+  border-color: hsla(9, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(9, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-334 {
+  --u-hue: 22;
+  --u-alpha: 0.63;
+  border-color: hsla(22, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(22, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-335 {
+  --u-hue: 35;
+  --u-alpha: 0.71;
+  border-color: hsla(35, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(35, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-336 {
+  --u-hue: 48;
+  --u-alpha: 0.15;
+  border-color: hsla(48, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(48, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-337 {
+  --u-hue: 61;
+  --u-alpha: 0.23;
+  border-color: hsla(61, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(61, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-338 {
+  --u-hue: 74;
+  --u-alpha: 0.31;
+  border-color: hsla(74, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(74, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-339 {
+  --u-hue: 87;
+  --u-alpha: 0.39;
+  border-color: hsla(87, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(87, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-340 {
+  --u-hue: 100;
+  --u-alpha: 0.47;
+  border-color: hsla(100, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(100, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-341 {
+  --u-hue: 113;
+  --u-alpha: 0.55;
+  border-color: hsla(113, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(113, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-342 {
+  --u-hue: 126;
+  --u-alpha: 0.63;
+  border-color: hsla(126, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(126, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-343 {
+  --u-hue: 139;
+  --u-alpha: 0.71;
+  border-color: hsla(139, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(139, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-344 {
+  --u-hue: 152;
+  --u-alpha: 0.15;
+  border-color: hsla(152, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(152, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-345 {
+  --u-hue: 165;
+  --u-alpha: 0.23;
+  border-color: hsla(165, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(165, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-346 {
+  --u-hue: 178;
+  --u-alpha: 0.31;
+  border-color: hsla(178, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(178, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-347 {
+  --u-hue: 191;
+  --u-alpha: 0.39;
+  border-color: hsla(191, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(191, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-348 {
+  --u-hue: 204;
+  --u-alpha: 0.47;
+  border-color: hsla(204, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(204, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-349 {
+  --u-hue: 217;
+  --u-alpha: 0.55;
+  border-color: hsla(217, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(217, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-350 {
+  --u-hue: 230;
+  --u-alpha: 0.63;
+  border-color: hsla(230, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(230, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-351 {
+  --u-hue: 243;
+  --u-alpha: 0.71;
+  border-color: hsla(243, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(243, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-352 {
+  --u-hue: 256;
+  --u-alpha: 0.15;
+  border-color: hsla(256, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(256, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-353 {
+  --u-hue: 269;
+  --u-alpha: 0.23;
+  border-color: hsla(269, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(269, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-354 {
+  --u-hue: 282;
+  --u-alpha: 0.31;
+  border-color: hsla(282, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(282, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-355 {
+  --u-hue: 295;
+  --u-alpha: 0.39;
+  border-color: hsla(295, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(295, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-356 {
+  --u-hue: 308;
+  --u-alpha: 0.47;
+  border-color: hsla(308, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(308, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-357 {
+  --u-hue: 321;
+  --u-alpha: 0.55;
+  border-color: hsla(321, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(321, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-358 {
+  --u-hue: 334;
+  --u-alpha: 0.63;
+  border-color: hsla(334, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(334, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-359 {
+  --u-hue: 347;
+  --u-alpha: 0.71;
+  border-color: hsla(347, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(347, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-360 {
+  --u-hue: 0;
+  --u-alpha: 0.15;
+  border-color: hsla(0, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(0, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-361 {
+  --u-hue: 13;
+  --u-alpha: 0.23;
+  border-color: hsla(13, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(13, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-362 {
+  --u-hue: 26;
+  --u-alpha: 0.31;
+  border-color: hsla(26, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(26, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-363 {
+  --u-hue: 39;
+  --u-alpha: 0.39;
+  border-color: hsla(39, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(39, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-364 {
+  --u-hue: 52;
+  --u-alpha: 0.47;
+  border-color: hsla(52, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(52, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-365 {
+  --u-hue: 65;
+  --u-alpha: 0.55;
+  border-color: hsla(65, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(65, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-366 {
+  --u-hue: 78;
+  --u-alpha: 0.63;
+  border-color: hsla(78, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(78, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-367 {
+  --u-hue: 91;
+  --u-alpha: 0.71;
+  border-color: hsla(91, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(91, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-368 {
+  --u-hue: 104;
+  --u-alpha: 0.15;
+  border-color: hsla(104, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(104, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-369 {
+  --u-hue: 117;
+  --u-alpha: 0.23;
+  border-color: hsla(117, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(117, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-370 {
+  --u-hue: 130;
+  --u-alpha: 0.31;
+  border-color: hsla(130, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(130, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-371 {
+  --u-hue: 143;
+  --u-alpha: 0.39;
+  border-color: hsla(143, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(143, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-372 {
+  --u-hue: 156;
+  --u-alpha: 0.47;
+  border-color: hsla(156, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(156, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-373 {
+  --u-hue: 169;
+  --u-alpha: 0.55;
+  border-color: hsla(169, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(169, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-374 {
+  --u-hue: 182;
+  --u-alpha: 0.63;
+  border-color: hsla(182, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(182, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-375 {
+  --u-hue: 195;
+  --u-alpha: 0.71;
+  border-color: hsla(195, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(195, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-376 {
+  --u-hue: 208;
+  --u-alpha: 0.15;
+  border-color: hsla(208, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(208, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-377 {
+  --u-hue: 221;
+  --u-alpha: 0.23;
+  border-color: hsla(221, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(221, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-378 {
+  --u-hue: 234;
+  --u-alpha: 0.31;
+  border-color: hsla(234, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(234, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-379 {
+  --u-hue: 247;
+  --u-alpha: 0.39;
+  border-color: hsla(247, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(247, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-380 {
+  --u-hue: 260;
+  --u-alpha: 0.47;
+  border-color: hsla(260, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(260, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-381 {
+  --u-hue: 273;
+  --u-alpha: 0.55;
+  border-color: hsla(273, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(273, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-382 {
+  --u-hue: 286;
+  --u-alpha: 0.63;
+  border-color: hsla(286, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(286, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-383 {
+  --u-hue: 299;
+  --u-alpha: 0.71;
+  border-color: hsla(299, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(299, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-384 {
+  --u-hue: 312;
+  --u-alpha: 0.15;
+  border-color: hsla(312, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(312, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-385 {
+  --u-hue: 325;
+  --u-alpha: 0.23;
+  border-color: hsla(325, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(325, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-386 {
+  --u-hue: 338;
+  --u-alpha: 0.31;
+  border-color: hsla(338, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(338, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-387 {
+  --u-hue: 351;
+  --u-alpha: 0.39;
+  border-color: hsla(351, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(351, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-388 {
+  --u-hue: 4;
+  --u-alpha: 0.47;
+  border-color: hsla(4, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(4, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-389 {
+  --u-hue: 17;
+  --u-alpha: 0.55;
+  border-color: hsla(17, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(17, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-390 {
+  --u-hue: 30;
+  --u-alpha: 0.63;
+  border-color: hsla(30, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(30, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-391 {
+  --u-hue: 43;
+  --u-alpha: 0.71;
+  border-color: hsla(43, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(43, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-392 {
+  --u-hue: 56;
+  --u-alpha: 0.15;
+  border-color: hsla(56, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(56, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-393 {
+  --u-hue: 69;
+  --u-alpha: 0.23;
+  border-color: hsla(69, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(69, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-394 {
+  --u-hue: 82;
+  --u-alpha: 0.31;
+  border-color: hsla(82, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(82, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-395 {
+  --u-hue: 95;
+  --u-alpha: 0.39;
+  border-color: hsla(95, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(95, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-396 {
+  --u-hue: 108;
+  --u-alpha: 0.47;
+  border-color: hsla(108, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(108, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-397 {
+  --u-hue: 121;
+  --u-alpha: 0.55;
+  border-color: hsla(121, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(121, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-398 {
+  --u-hue: 134;
+  --u-alpha: 0.63;
+  border-color: hsla(134, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(134, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-399 {
+  --u-hue: 147;
+  --u-alpha: 0.71;
+  border-color: hsla(147, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(147, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-400 {
+  --u-hue: 160;
+  --u-alpha: 0.15;
+  border-color: hsla(160, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(160, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-401 {
+  --u-hue: 173;
+  --u-alpha: 0.23;
+  border-color: hsla(173, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(173, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-402 {
+  --u-hue: 186;
+  --u-alpha: 0.31;
+  border-color: hsla(186, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(186, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-403 {
+  --u-hue: 199;
+  --u-alpha: 0.39;
+  border-color: hsla(199, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(199, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-404 {
+  --u-hue: 212;
+  --u-alpha: 0.47;
+  border-color: hsla(212, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(212, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-405 {
+  --u-hue: 225;
+  --u-alpha: 0.55;
+  border-color: hsla(225, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(225, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-406 {
+  --u-hue: 238;
+  --u-alpha: 0.63;
+  border-color: hsla(238, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(238, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-407 {
+  --u-hue: 251;
+  --u-alpha: 0.71;
+  border-color: hsla(251, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(251, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-408 {
+  --u-hue: 264;
+  --u-alpha: 0.15;
+  border-color: hsla(264, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(264, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-409 {
+  --u-hue: 277;
+  --u-alpha: 0.23;
+  border-color: hsla(277, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(277, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-410 {
+  --u-hue: 290;
+  --u-alpha: 0.31;
+  border-color: hsla(290, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(290, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-411 {
+  --u-hue: 303;
+  --u-alpha: 0.39;
+  border-color: hsla(303, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(303, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-412 {
+  --u-hue: 316;
+  --u-alpha: 0.47;
+  border-color: hsla(316, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(316, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-413 {
+  --u-hue: 329;
+  --u-alpha: 0.55;
+  border-color: hsla(329, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(329, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-414 {
+  --u-hue: 342;
+  --u-alpha: 0.63;
+  border-color: hsla(342, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(342, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-415 {
+  --u-hue: 355;
+  --u-alpha: 0.71;
+  border-color: hsla(355, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(355, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-416 {
+  --u-hue: 8;
+  --u-alpha: 0.15;
+  border-color: hsla(8, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(8, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-417 {
+  --u-hue: 21;
+  --u-alpha: 0.23;
+  border-color: hsla(21, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(21, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-418 {
+  --u-hue: 34;
+  --u-alpha: 0.31;
+  border-color: hsla(34, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(34, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-419 {
+  --u-hue: 47;
+  --u-alpha: 0.39;
+  border-color: hsla(47, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(47, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-420 {
+  --u-hue: 60;
+  --u-alpha: 0.47;
+  border-color: hsla(60, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(60, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-421 {
+  --u-hue: 73;
+  --u-alpha: 0.55;
+  border-color: hsla(73, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(73, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-422 {
+  --u-hue: 86;
+  --u-alpha: 0.63;
+  border-color: hsla(86, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(86, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-423 {
+  --u-hue: 99;
+  --u-alpha: 0.71;
+  border-color: hsla(99, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(99, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-424 {
+  --u-hue: 112;
+  --u-alpha: 0.15;
+  border-color: hsla(112, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(112, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-425 {
+  --u-hue: 125;
+  --u-alpha: 0.23;
+  border-color: hsla(125, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(125, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-426 {
+  --u-hue: 138;
+  --u-alpha: 0.31;
+  border-color: hsla(138, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(138, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-427 {
+  --u-hue: 151;
+  --u-alpha: 0.39;
+  border-color: hsla(151, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(151, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-428 {
+  --u-hue: 164;
+  --u-alpha: 0.47;
+  border-color: hsla(164, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(164, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-429 {
+  --u-hue: 177;
+  --u-alpha: 0.55;
+  border-color: hsla(177, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(177, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-430 {
+  --u-hue: 190;
+  --u-alpha: 0.63;
+  border-color: hsla(190, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(190, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-431 {
+  --u-hue: 203;
+  --u-alpha: 0.71;
+  border-color: hsla(203, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(203, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-432 {
+  --u-hue: 216;
+  --u-alpha: 0.15;
+  border-color: hsla(216, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(216, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-433 {
+  --u-hue: 229;
+  --u-alpha: 0.23;
+  border-color: hsla(229, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(229, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-434 {
+  --u-hue: 242;
+  --u-alpha: 0.31;
+  border-color: hsla(242, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(242, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-435 {
+  --u-hue: 255;
+  --u-alpha: 0.39;
+  border-color: hsla(255, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(255, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-436 {
+  --u-hue: 268;
+  --u-alpha: 0.47;
+  border-color: hsla(268, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(268, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-437 {
+  --u-hue: 281;
+  --u-alpha: 0.55;
+  border-color: hsla(281, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(281, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-438 {
+  --u-hue: 294;
+  --u-alpha: 0.63;
+  border-color: hsla(294, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(294, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-439 {
+  --u-hue: 307;
+  --u-alpha: 0.71;
+  border-color: hsla(307, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(307, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-440 {
+  --u-hue: 320;
+  --u-alpha: 0.15;
+  border-color: hsla(320, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(320, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-441 {
+  --u-hue: 333;
+  --u-alpha: 0.23;
+  border-color: hsla(333, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(333, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-442 {
+  --u-hue: 346;
+  --u-alpha: 0.31;
+  border-color: hsla(346, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(346, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-443 {
+  --u-hue: 359;
+  --u-alpha: 0.39;
+  border-color: hsla(359, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(359, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-444 {
+  --u-hue: 12;
+  --u-alpha: 0.47;
+  border-color: hsla(12, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(12, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-445 {
+  --u-hue: 25;
+  --u-alpha: 0.55;
+  border-color: hsla(25, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(25, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-446 {
+  --u-hue: 38;
+  --u-alpha: 0.63;
+  border-color: hsla(38, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(38, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-447 {
+  --u-hue: 51;
+  --u-alpha: 0.71;
+  border-color: hsla(51, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(51, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-448 {
+  --u-hue: 64;
+  --u-alpha: 0.15;
+  border-color: hsla(64, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(64, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-449 {
+  --u-hue: 77;
+  --u-alpha: 0.23;
+  border-color: hsla(77, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(77, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-450 {
+  --u-hue: 90;
+  --u-alpha: 0.31;
+  border-color: hsla(90, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(90, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-451 {
+  --u-hue: 103;
+  --u-alpha: 0.39;
+  border-color: hsla(103, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(103, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-452 {
+  --u-hue: 116;
+  --u-alpha: 0.47;
+  border-color: hsla(116, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(116, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-453 {
+  --u-hue: 129;
+  --u-alpha: 0.55;
+  border-color: hsla(129, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(129, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-454 {
+  --u-hue: 142;
+  --u-alpha: 0.63;
+  border-color: hsla(142, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(142, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-455 {
+  --u-hue: 155;
+  --u-alpha: 0.71;
+  border-color: hsla(155, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(155, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-456 {
+  --u-hue: 168;
+  --u-alpha: 0.15;
+  border-color: hsla(168, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(168, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-457 {
+  --u-hue: 181;
+  --u-alpha: 0.23;
+  border-color: hsla(181, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(181, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-458 {
+  --u-hue: 194;
+  --u-alpha: 0.31;
+  border-color: hsla(194, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(194, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-459 {
+  --u-hue: 207;
+  --u-alpha: 0.39;
+  border-color: hsla(207, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(207, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-460 {
+  --u-hue: 220;
+  --u-alpha: 0.47;
+  border-color: hsla(220, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(220, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-461 {
+  --u-hue: 233;
+  --u-alpha: 0.55;
+  border-color: hsla(233, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(233, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-462 {
+  --u-hue: 246;
+  --u-alpha: 0.63;
+  border-color: hsla(246, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(246, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-463 {
+  --u-hue: 259;
+  --u-alpha: 0.71;
+  border-color: hsla(259, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(259, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-464 {
+  --u-hue: 272;
+  --u-alpha: 0.15;
+  border-color: hsla(272, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(272, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-465 {
+  --u-hue: 285;
+  --u-alpha: 0.23;
+  border-color: hsla(285, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(285, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-466 {
+  --u-hue: 298;
+  --u-alpha: 0.31;
+  border-color: hsla(298, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(298, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-467 {
+  --u-hue: 311;
+  --u-alpha: 0.39;
+  border-color: hsla(311, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(311, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-468 {
+  --u-hue: 324;
+  --u-alpha: 0.47;
+  border-color: hsla(324, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(324, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-469 {
+  --u-hue: 337;
+  --u-alpha: 0.55;
+  border-color: hsla(337, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(337, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-470 {
+  --u-hue: 350;
+  --u-alpha: 0.63;
+  border-color: hsla(350, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(350, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-471 {
+  --u-hue: 3;
+  --u-alpha: 0.71;
+  border-color: hsla(3, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(3, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-472 {
+  --u-hue: 16;
+  --u-alpha: 0.15;
+  border-color: hsla(16, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(16, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-473 {
+  --u-hue: 29;
+  --u-alpha: 0.23;
+  border-color: hsla(29, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(29, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-474 {
+  --u-hue: 42;
+  --u-alpha: 0.31;
+  border-color: hsla(42, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(42, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-475 {
+  --u-hue: 55;
+  --u-alpha: 0.39;
+  border-color: hsla(55, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(55, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-476 {
+  --u-hue: 68;
+  --u-alpha: 0.47;
+  border-color: hsla(68, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(68, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-477 {
+  --u-hue: 81;
+  --u-alpha: 0.55;
+  border-color: hsla(81, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(81, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-478 {
+  --u-hue: 94;
+  --u-alpha: 0.63;
+  border-color: hsla(94, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(94, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-479 {
+  --u-hue: 107;
+  --u-alpha: 0.71;
+  border-color: hsla(107, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(107, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-480 {
+  --u-hue: 120;
+  --u-alpha: 0.15;
+  border-color: hsla(120, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(120, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-481 {
+  --u-hue: 133;
+  --u-alpha: 0.23;
+  border-color: hsla(133, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(133, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-482 {
+  --u-hue: 146;
+  --u-alpha: 0.31;
+  border-color: hsla(146, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(146, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-483 {
+  --u-hue: 159;
+  --u-alpha: 0.39;
+  border-color: hsla(159, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(159, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-484 {
+  --u-hue: 172;
+  --u-alpha: 0.47;
+  border-color: hsla(172, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(172, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-485 {
+  --u-hue: 185;
+  --u-alpha: 0.55;
+  border-color: hsla(185, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(185, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-486 {
+  --u-hue: 198;
+  --u-alpha: 0.63;
+  border-color: hsla(198, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(198, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-487 {
+  --u-hue: 211;
+  --u-alpha: 0.71;
+  border-color: hsla(211, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(211, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-488 {
+  --u-hue: 224;
+  --u-alpha: 0.15;
+  border-color: hsla(224, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(224, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-489 {
+  --u-hue: 237;
+  --u-alpha: 0.23;
+  border-color: hsla(237, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(237, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-490 {
+  --u-hue: 250;
+  --u-alpha: 0.31;
+  border-color: hsla(250, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(250, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-491 {
+  --u-hue: 263;
+  --u-alpha: 0.39;
+  border-color: hsla(263, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(263, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-492 {
+  --u-hue: 276;
+  --u-alpha: 0.47;
+  border-color: hsla(276, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(276, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-493 {
+  --u-hue: 289;
+  --u-alpha: 0.55;
+  border-color: hsla(289, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(289, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-494 {
+  --u-hue: 302;
+  --u-alpha: 0.63;
+  border-color: hsla(302, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(302, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-495 {
+  --u-hue: 315;
+  --u-alpha: 0.71;
+  border-color: hsla(315, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(315, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-496 {
+  --u-hue: 328;
+  --u-alpha: 0.15;
+  border-color: hsla(328, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(328, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-497 {
+  --u-hue: 341;
+  --u-alpha: 0.23;
+  border-color: hsla(341, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(341, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-498 {
+  --u-hue: 354;
+  --u-alpha: 0.31;
+  border-color: hsla(354, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(354, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-499 {
+  --u-hue: 7;
+  --u-alpha: 0.39;
+  border-color: hsla(7, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(7, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-500 {
+  --u-hue: 20;
+  --u-alpha: 0.47;
+  border-color: hsla(20, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(20, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-501 {
+  --u-hue: 33;
+  --u-alpha: 0.55;
+  border-color: hsla(33, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(33, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-502 {
+  --u-hue: 46;
+  --u-alpha: 0.63;
+  border-color: hsla(46, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(46, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-503 {
+  --u-hue: 59;
+  --u-alpha: 0.71;
+  border-color: hsla(59, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(59, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-504 {
+  --u-hue: 72;
+  --u-alpha: 0.15;
+  border-color: hsla(72, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(72, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-505 {
+  --u-hue: 85;
+  --u-alpha: 0.23;
+  border-color: hsla(85, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(85, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-506 {
+  --u-hue: 98;
+  --u-alpha: 0.31;
+  border-color: hsla(98, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(98, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-507 {
+  --u-hue: 111;
+  --u-alpha: 0.39;
+  border-color: hsla(111, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(111, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-508 {
+  --u-hue: 124;
+  --u-alpha: 0.47;
+  border-color: hsla(124, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(124, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-509 {
+  --u-hue: 137;
+  --u-alpha: 0.55;
+  border-color: hsla(137, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(137, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-510 {
+  --u-hue: 150;
+  --u-alpha: 0.63;
+  border-color: hsla(150, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(150, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-511 {
+  --u-hue: 163;
+  --u-alpha: 0.71;
+  border-color: hsla(163, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(163, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-512 {
+  --u-hue: 176;
+  --u-alpha: 0.15;
+  border-color: hsla(176, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(176, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-513 {
+  --u-hue: 189;
+  --u-alpha: 0.23;
+  border-color: hsla(189, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(189, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-514 {
+  --u-hue: 202;
+  --u-alpha: 0.31;
+  border-color: hsla(202, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(202, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-515 {
+  --u-hue: 215;
+  --u-alpha: 0.39;
+  border-color: hsla(215, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(215, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-516 {
+  --u-hue: 228;
+  --u-alpha: 0.47;
+  border-color: hsla(228, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(228, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-517 {
+  --u-hue: 241;
+  --u-alpha: 0.55;
+  border-color: hsla(241, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(241, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-518 {
+  --u-hue: 254;
+  --u-alpha: 0.63;
+  border-color: hsla(254, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(254, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-519 {
+  --u-hue: 267;
+  --u-alpha: 0.71;
+  border-color: hsla(267, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(267, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-520 {
+  --u-hue: 280;
+  --u-alpha: 0.15;
+  border-color: hsla(280, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(280, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-521 {
+  --u-hue: 293;
+  --u-alpha: 0.23;
+  border-color: hsla(293, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(293, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-522 {
+  --u-hue: 306;
+  --u-alpha: 0.31;
+  border-color: hsla(306, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(306, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-523 {
+  --u-hue: 319;
+  --u-alpha: 0.39;
+  border-color: hsla(319, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(319, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-524 {
+  --u-hue: 332;
+  --u-alpha: 0.47;
+  border-color: hsla(332, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(332, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-525 {
+  --u-hue: 345;
+  --u-alpha: 0.55;
+  border-color: hsla(345, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(345, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-526 {
+  --u-hue: 358;
+  --u-alpha: 0.63;
+  border-color: hsla(358, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(358, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-527 {
+  --u-hue: 11;
+  --u-alpha: 0.71;
+  border-color: hsla(11, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(11, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-528 {
+  --u-hue: 24;
+  --u-alpha: 0.15;
+  border-color: hsla(24, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(24, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-529 {
+  --u-hue: 37;
+  --u-alpha: 0.23;
+  border-color: hsla(37, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(37, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-530 {
+  --u-hue: 50;
+  --u-alpha: 0.31;
+  border-color: hsla(50, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(50, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-531 {
+  --u-hue: 63;
+  --u-alpha: 0.39;
+  border-color: hsla(63, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(63, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-532 {
+  --u-hue: 76;
+  --u-alpha: 0.47;
+  border-color: hsla(76, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(76, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-533 {
+  --u-hue: 89;
+  --u-alpha: 0.55;
+  border-color: hsla(89, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(89, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-534 {
+  --u-hue: 102;
+  --u-alpha: 0.63;
+  border-color: hsla(102, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(102, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-535 {
+  --u-hue: 115;
+  --u-alpha: 0.71;
+  border-color: hsla(115, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(115, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-536 {
+  --u-hue: 128;
+  --u-alpha: 0.15;
+  border-color: hsla(128, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(128, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-537 {
+  --u-hue: 141;
+  --u-alpha: 0.23;
+  border-color: hsla(141, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(141, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-538 {
+  --u-hue: 154;
+  --u-alpha: 0.31;
+  border-color: hsla(154, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(154, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-539 {
+  --u-hue: 167;
+  --u-alpha: 0.39;
+  border-color: hsla(167, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(167, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-540 {
+  --u-hue: 180;
+  --u-alpha: 0.47;
+  border-color: hsla(180, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(180, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-541 {
+  --u-hue: 193;
+  --u-alpha: 0.55;
+  border-color: hsla(193, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(193, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-542 {
+  --u-hue: 206;
+  --u-alpha: 0.63;
+  border-color: hsla(206, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(206, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-543 {
+  --u-hue: 219;
+  --u-alpha: 0.71;
+  border-color: hsla(219, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(219, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-544 {
+  --u-hue: 232;
+  --u-alpha: 0.15;
+  border-color: hsla(232, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(232, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-545 {
+  --u-hue: 245;
+  --u-alpha: 0.23;
+  border-color: hsla(245, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(245, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-546 {
+  --u-hue: 258;
+  --u-alpha: 0.31;
+  border-color: hsla(258, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(258, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-547 {
+  --u-hue: 271;
+  --u-alpha: 0.39;
+  border-color: hsla(271, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(271, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-548 {
+  --u-hue: 284;
+  --u-alpha: 0.47;
+  border-color: hsla(284, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(284, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-549 {
+  --u-hue: 297;
+  --u-alpha: 0.55;
+  border-color: hsla(297, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(297, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-550 {
+  --u-hue: 310;
+  --u-alpha: 0.63;
+  border-color: hsla(310, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(310, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-551 {
+  --u-hue: 323;
+  --u-alpha: 0.71;
+  border-color: hsla(323, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(323, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-552 {
+  --u-hue: 336;
+  --u-alpha: 0.15;
+  border-color: hsla(336, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(336, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-553 {
+  --u-hue: 349;
+  --u-alpha: 0.23;
+  border-color: hsla(349, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(349, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-554 {
+  --u-hue: 2;
+  --u-alpha: 0.31;
+  border-color: hsla(2, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(2, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-555 {
+  --u-hue: 15;
+  --u-alpha: 0.39;
+  border-color: hsla(15, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(15, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-556 {
+  --u-hue: 28;
+  --u-alpha: 0.47;
+  border-color: hsla(28, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(28, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-557 {
+  --u-hue: 41;
+  --u-alpha: 0.55;
+  border-color: hsla(41, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(41, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-558 {
+  --u-hue: 54;
+  --u-alpha: 0.63;
+  border-color: hsla(54, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(54, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-559 {
+  --u-hue: 67;
+  --u-alpha: 0.71;
+  border-color: hsla(67, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(67, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-560 {
+  --u-hue: 80;
+  --u-alpha: 0.15;
+  border-color: hsla(80, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(80, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-561 {
+  --u-hue: 93;
+  --u-alpha: 0.23;
+  border-color: hsla(93, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(93, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-562 {
+  --u-hue: 106;
+  --u-alpha: 0.31;
+  border-color: hsla(106, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(106, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-563 {
+  --u-hue: 119;
+  --u-alpha: 0.39;
+  border-color: hsla(119, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(119, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-564 {
+  --u-hue: 132;
+  --u-alpha: 0.47;
+  border-color: hsla(132, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(132, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-565 {
+  --u-hue: 145;
+  --u-alpha: 0.55;
+  border-color: hsla(145, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(145, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-566 {
+  --u-hue: 158;
+  --u-alpha: 0.63;
+  border-color: hsla(158, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(158, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-567 {
+  --u-hue: 171;
+  --u-alpha: 0.71;
+  border-color: hsla(171, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(171, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-568 {
+  --u-hue: 184;
+  --u-alpha: 0.15;
+  border-color: hsla(184, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(184, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-569 {
+  --u-hue: 197;
+  --u-alpha: 0.23;
+  border-color: hsla(197, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(197, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-570 {
+  --u-hue: 210;
+  --u-alpha: 0.31;
+  border-color: hsla(210, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(210, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-571 {
+  --u-hue: 223;
+  --u-alpha: 0.39;
+  border-color: hsla(223, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(223, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-572 {
+  --u-hue: 236;
+  --u-alpha: 0.47;
+  border-color: hsla(236, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(236, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-573 {
+  --u-hue: 249;
+  --u-alpha: 0.55;
+  border-color: hsla(249, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(249, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-574 {
+  --u-hue: 262;
+  --u-alpha: 0.63;
+  border-color: hsla(262, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(262, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-575 {
+  --u-hue: 275;
+  --u-alpha: 0.71;
+  border-color: hsla(275, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(275, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-576 {
+  --u-hue: 288;
+  --u-alpha: 0.15;
+  border-color: hsla(288, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(288, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-577 {
+  --u-hue: 301;
+  --u-alpha: 0.23;
+  border-color: hsla(301, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(301, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-578 {
+  --u-hue: 314;
+  --u-alpha: 0.31;
+  border-color: hsla(314, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(314, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-579 {
+  --u-hue: 327;
+  --u-alpha: 0.39;
+  border-color: hsla(327, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(327, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-580 {
+  --u-hue: 340;
+  --u-alpha: 0.47;
+  border-color: hsla(340, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(340, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-581 {
+  --u-hue: 353;
+  --u-alpha: 0.55;
+  border-color: hsla(353, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(353, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-582 {
+  --u-hue: 6;
+  --u-alpha: 0.63;
+  border-color: hsla(6, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(6, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-583 {
+  --u-hue: 19;
+  --u-alpha: 0.71;
+  border-color: hsla(19, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(19, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-584 {
+  --u-hue: 32;
+  --u-alpha: 0.15;
+  border-color: hsla(32, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(32, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-585 {
+  --u-hue: 45;
+  --u-alpha: 0.23;
+  border-color: hsla(45, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(45, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-586 {
+  --u-hue: 58;
+  --u-alpha: 0.31;
+  border-color: hsla(58, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(58, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-587 {
+  --u-hue: 71;
+  --u-alpha: 0.39;
+  border-color: hsla(71, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(71, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-588 {
+  --u-hue: 84;
+  --u-alpha: 0.47;
+  border-color: hsla(84, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(84, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-589 {
+  --u-hue: 97;
+  --u-alpha: 0.55;
+  border-color: hsla(97, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(97, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-590 {
+  --u-hue: 110;
+  --u-alpha: 0.63;
+  border-color: hsla(110, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(110, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-591 {
+  --u-hue: 123;
+  --u-alpha: 0.71;
+  border-color: hsla(123, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(123, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-592 {
+  --u-hue: 136;
+  --u-alpha: 0.15;
+  border-color: hsla(136, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(136, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-593 {
+  --u-hue: 149;
+  --u-alpha: 0.23;
+  border-color: hsla(149, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(149, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-594 {
+  --u-hue: 162;
+  --u-alpha: 0.31;
+  border-color: hsla(162, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(162, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-595 {
+  --u-hue: 175;
+  --u-alpha: 0.39;
+  border-color: hsla(175, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(175, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-596 {
+  --u-hue: 188;
+  --u-alpha: 0.47;
+  border-color: hsla(188, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(188, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-597 {
+  --u-hue: 201;
+  --u-alpha: 0.55;
+  border-color: hsla(201, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(201, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-598 {
+  --u-hue: 214;
+  --u-alpha: 0.63;
+  border-color: hsla(214, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(214, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-599 {
+  --u-hue: 227;
+  --u-alpha: 0.71;
+  border-color: hsla(227, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(227, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-600 {
+  --u-hue: 240;
+  --u-alpha: 0.15;
+  border-color: hsla(240, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(240, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-601 {
+  --u-hue: 253;
+  --u-alpha: 0.23;
+  border-color: hsla(253, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(253, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-602 {
+  --u-hue: 266;
+  --u-alpha: 0.31;
+  border-color: hsla(266, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(266, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-603 {
+  --u-hue: 279;
+  --u-alpha: 0.39;
+  border-color: hsla(279, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(279, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-604 {
+  --u-hue: 292;
+  --u-alpha: 0.47;
+  border-color: hsla(292, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(292, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-605 {
+  --u-hue: 305;
+  --u-alpha: 0.55;
+  border-color: hsla(305, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(305, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-606 {
+  --u-hue: 318;
+  --u-alpha: 0.63;
+  border-color: hsla(318, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(318, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-607 {
+  --u-hue: 331;
+  --u-alpha: 0.71;
+  border-color: hsla(331, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(331, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-608 {
+  --u-hue: 344;
+  --u-alpha: 0.15;
+  border-color: hsla(344, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(344, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-609 {
+  --u-hue: 357;
+  --u-alpha: 0.23;
+  border-color: hsla(357, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(357, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-610 {
+  --u-hue: 10;
+  --u-alpha: 0.31;
+  border-color: hsla(10, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(10, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-611 {
+  --u-hue: 23;
+  --u-alpha: 0.39;
+  border-color: hsla(23, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(23, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-612 {
+  --u-hue: 36;
+  --u-alpha: 0.47;
+  border-color: hsla(36, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(36, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-613 {
+  --u-hue: 49;
+  --u-alpha: 0.55;
+  border-color: hsla(49, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(49, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-614 {
+  --u-hue: 62;
+  --u-alpha: 0.63;
+  border-color: hsla(62, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(62, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-615 {
+  --u-hue: 75;
+  --u-alpha: 0.71;
+  border-color: hsla(75, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(75, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-616 {
+  --u-hue: 88;
+  --u-alpha: 0.15;
+  border-color: hsla(88, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(88, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-617 {
+  --u-hue: 101;
+  --u-alpha: 0.23;
+  border-color: hsla(101, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(101, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-618 {
+  --u-hue: 114;
+  --u-alpha: 0.31;
+  border-color: hsla(114, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(114, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-619 {
+  --u-hue: 127;
+  --u-alpha: 0.39;
+  border-color: hsla(127, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(127, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-620 {
+  --u-hue: 140;
+  --u-alpha: 0.47;
+  border-color: hsla(140, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(140, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-621 {
+  --u-hue: 153;
+  --u-alpha: 0.55;
+  border-color: hsla(153, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(153, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-622 {
+  --u-hue: 166;
+  --u-alpha: 0.63;
+  border-color: hsla(166, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(166, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-623 {
+  --u-hue: 179;
+  --u-alpha: 0.71;
+  border-color: hsla(179, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(179, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-624 {
+  --u-hue: 192;
+  --u-alpha: 0.15;
+  border-color: hsla(192, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(192, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-625 {
+  --u-hue: 205;
+  --u-alpha: 0.23;
+  border-color: hsla(205, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(205, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-626 {
+  --u-hue: 218;
+  --u-alpha: 0.31;
+  border-color: hsla(218, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(218, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-627 {
+  --u-hue: 231;
+  --u-alpha: 0.39;
+  border-color: hsla(231, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(231, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-628 {
+  --u-hue: 244;
+  --u-alpha: 0.47;
+  border-color: hsla(244, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(244, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-629 {
+  --u-hue: 257;
+  --u-alpha: 0.55;
+  border-color: hsla(257, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(257, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-630 {
+  --u-hue: 270;
+  --u-alpha: 0.63;
+  border-color: hsla(270, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(270, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-631 {
+  --u-hue: 283;
+  --u-alpha: 0.71;
+  border-color: hsla(283, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(283, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-632 {
+  --u-hue: 296;
+  --u-alpha: 0.15;
+  border-color: hsla(296, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(296, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-633 {
+  --u-hue: 309;
+  --u-alpha: 0.23;
+  border-color: hsla(309, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(309, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-634 {
+  --u-hue: 322;
+  --u-alpha: 0.31;
+  border-color: hsla(322, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(322, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-635 {
+  --u-hue: 335;
+  --u-alpha: 0.39;
+  border-color: hsla(335, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(335, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-636 {
+  --u-hue: 348;
+  --u-alpha: 0.47;
+  border-color: hsla(348, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(348, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-637 {
+  --u-hue: 1;
+  --u-alpha: 0.55;
+  border-color: hsla(1, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(1, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-638 {
+  --u-hue: 14;
+  --u-alpha: 0.63;
+  border-color: hsla(14, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(14, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-639 {
+  --u-hue: 27;
+  --u-alpha: 0.71;
+  border-color: hsla(27, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(27, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-640 {
+  --u-hue: 40;
+  --u-alpha: 0.15;
+  border-color: hsla(40, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(40, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-641 {
+  --u-hue: 53;
+  --u-alpha: 0.23;
+  border-color: hsla(53, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(53, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-642 {
+  --u-hue: 66;
+  --u-alpha: 0.31;
+  border-color: hsla(66, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(66, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-643 {
+  --u-hue: 79;
+  --u-alpha: 0.39;
+  border-color: hsla(79, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(79, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-644 {
+  --u-hue: 92;
+  --u-alpha: 0.47;
+  border-color: hsla(92, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(92, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-645 {
+  --u-hue: 105;
+  --u-alpha: 0.55;
+  border-color: hsla(105, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(105, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-646 {
+  --u-hue: 118;
+  --u-alpha: 0.63;
+  border-color: hsla(118, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(118, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-647 {
+  --u-hue: 131;
+  --u-alpha: 0.71;
+  border-color: hsla(131, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(131, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-648 {
+  --u-hue: 144;
+  --u-alpha: 0.15;
+  border-color: hsla(144, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(144, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-649 {
+  --u-hue: 157;
+  --u-alpha: 0.23;
+  border-color: hsla(157, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(157, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-650 {
+  --u-hue: 170;
+  --u-alpha: 0.31;
+  border-color: hsla(170, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(170, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-651 {
+  --u-hue: 183;
+  --u-alpha: 0.39;
+  border-color: hsla(183, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(183, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-652 {
+  --u-hue: 196;
+  --u-alpha: 0.47;
+  border-color: hsla(196, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(196, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-653 {
+  --u-hue: 209;
+  --u-alpha: 0.55;
+  border-color: hsla(209, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(209, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-654 {
+  --u-hue: 222;
+  --u-alpha: 0.63;
+  border-color: hsla(222, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(222, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-655 {
+  --u-hue: 235;
+  --u-alpha: 0.71;
+  border-color: hsla(235, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(235, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-656 {
+  --u-hue: 248;
+  --u-alpha: 0.15;
+  border-color: hsla(248, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(248, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-657 {
+  --u-hue: 261;
+  --u-alpha: 0.23;
+  border-color: hsla(261, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(261, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-658 {
+  --u-hue: 274;
+  --u-alpha: 0.31;
+  border-color: hsla(274, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(274, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-659 {
+  --u-hue: 287;
+  --u-alpha: 0.39;
+  border-color: hsla(287, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(287, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-660 {
+  --u-hue: 300;
+  --u-alpha: 0.47;
+  border-color: hsla(300, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(300, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-661 {
+  --u-hue: 313;
+  --u-alpha: 0.55;
+  border-color: hsla(313, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(313, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-662 {
+  --u-hue: 326;
+  --u-alpha: 0.63;
+  border-color: hsla(326, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(326, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-663 {
+  --u-hue: 339;
+  --u-alpha: 0.71;
+  border-color: hsla(339, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(339, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-664 {
+  --u-hue: 352;
+  --u-alpha: 0.15;
+  border-color: hsla(352, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(352, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-665 {
+  --u-hue: 5;
+  --u-alpha: 0.23;
+  border-color: hsla(5, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(5, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-666 {
+  --u-hue: 18;
+  --u-alpha: 0.31;
+  border-color: hsla(18, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(18, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-667 {
+  --u-hue: 31;
+  --u-alpha: 0.39;
+  border-color: hsla(31, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(31, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-668 {
+  --u-hue: 44;
+  --u-alpha: 0.47;
+  border-color: hsla(44, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(44, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-669 {
+  --u-hue: 57;
+  --u-alpha: 0.55;
+  border-color: hsla(57, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(57, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-670 {
+  --u-hue: 70;
+  --u-alpha: 0.63;
+  border-color: hsla(70, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(70, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-671 {
+  --u-hue: 83;
+  --u-alpha: 0.71;
+  border-color: hsla(83, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(83, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-672 {
+  --u-hue: 96;
+  --u-alpha: 0.15;
+  border-color: hsla(96, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(96, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-673 {
+  --u-hue: 109;
+  --u-alpha: 0.23;
+  border-color: hsla(109, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(109, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-674 {
+  --u-hue: 122;
+  --u-alpha: 0.31;
+  border-color: hsla(122, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(122, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-675 {
+  --u-hue: 135;
+  --u-alpha: 0.39;
+  border-color: hsla(135, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(135, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-676 {
+  --u-hue: 148;
+  --u-alpha: 0.47;
+  border-color: hsla(148, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(148, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-677 {
+  --u-hue: 161;
+  --u-alpha: 0.55;
+  border-color: hsla(161, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(161, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-678 {
+  --u-hue: 174;
+  --u-alpha: 0.63;
+  border-color: hsla(174, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(174, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-679 {
+  --u-hue: 187;
+  --u-alpha: 0.71;
+  border-color: hsla(187, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(187, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-680 {
+  --u-hue: 200;
+  --u-alpha: 0.15;
+  border-color: hsla(200, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(200, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-681 {
+  --u-hue: 213;
+  --u-alpha: 0.23;
+  border-color: hsla(213, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(213, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-682 {
+  --u-hue: 226;
+  --u-alpha: 0.31;
+  border-color: hsla(226, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(226, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-683 {
+  --u-hue: 239;
+  --u-alpha: 0.39;
+  border-color: hsla(239, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(239, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-684 {
+  --u-hue: 252;
+  --u-alpha: 0.47;
+  border-color: hsla(252, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(252, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-685 {
+  --u-hue: 265;
+  --u-alpha: 0.55;
+  border-color: hsla(265, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(265, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-686 {
+  --u-hue: 278;
+  --u-alpha: 0.63;
+  border-color: hsla(278, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(278, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-687 {
+  --u-hue: 291;
+  --u-alpha: 0.71;
+  border-color: hsla(291, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(291, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-688 {
+  --u-hue: 304;
+  --u-alpha: 0.15;
+  border-color: hsla(304, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(304, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-689 {
+  --u-hue: 317;
+  --u-alpha: 0.23;
+  border-color: hsla(317, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(317, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-690 {
+  --u-hue: 330;
+  --u-alpha: 0.31;
+  border-color: hsla(330, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(330, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-691 {
+  --u-hue: 343;
+  --u-alpha: 0.39;
+  border-color: hsla(343, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(343, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-692 {
+  --u-hue: 356;
+  --u-alpha: 0.47;
+  border-color: hsla(356, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(356, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-693 {
+  --u-hue: 9;
+  --u-alpha: 0.55;
+  border-color: hsla(9, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(9, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-694 {
+  --u-hue: 22;
+  --u-alpha: 0.63;
+  border-color: hsla(22, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(22, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-695 {
+  --u-hue: 35;
+  --u-alpha: 0.71;
+  border-color: hsla(35, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(35, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-696 {
+  --u-hue: 48;
+  --u-alpha: 0.15;
+  border-color: hsla(48, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(48, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-697 {
+  --u-hue: 61;
+  --u-alpha: 0.23;
+  border-color: hsla(61, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(61, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-698 {
+  --u-hue: 74;
+  --u-alpha: 0.31;
+  border-color: hsla(74, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(74, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-699 {
+  --u-hue: 87;
+  --u-alpha: 0.39;
+  border-color: hsla(87, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(87, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-700 {
+  --u-hue: 100;
+  --u-alpha: 0.47;
+  border-color: hsla(100, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(100, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-701 {
+  --u-hue: 113;
+  --u-alpha: 0.55;
+  border-color: hsla(113, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(113, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-702 {
+  --u-hue: 126;
+  --u-alpha: 0.63;
+  border-color: hsla(126, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(126, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-703 {
+  --u-hue: 139;
+  --u-alpha: 0.71;
+  border-color: hsla(139, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(139, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-704 {
+  --u-hue: 152;
+  --u-alpha: 0.15;
+  border-color: hsla(152, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(152, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-705 {
+  --u-hue: 165;
+  --u-alpha: 0.23;
+  border-color: hsla(165, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(165, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-706 {
+  --u-hue: 178;
+  --u-alpha: 0.31;
+  border-color: hsla(178, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(178, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-707 {
+  --u-hue: 191;
+  --u-alpha: 0.39;
+  border-color: hsla(191, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(191, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-708 {
+  --u-hue: 204;
+  --u-alpha: 0.47;
+  border-color: hsla(204, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(204, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-709 {
+  --u-hue: 217;
+  --u-alpha: 0.55;
+  border-color: hsla(217, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(217, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-710 {
+  --u-hue: 230;
+  --u-alpha: 0.63;
+  border-color: hsla(230, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(230, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
+.arena-u-preset-711 {
+  --u-hue: 243;
+  --u-alpha: 0.71;
+  border-color: hsla(243, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(243, 85%, 55%, 0.71);
+  transition-delay: 40ms;
+}
+.arena-u-preset-712 {
+  --u-hue: 256;
+  --u-alpha: 0.15;
+  border-color: hsla(256, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(256, 85%, 55%, 0.15);
+  transition-delay: 80ms;
+}
+.arena-u-preset-713 {
+  --u-hue: 269;
+  --u-alpha: 0.23;
+  border-color: hsla(269, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(269, 85%, 55%, 0.23);
+  transition-delay: 120ms;
+}
+.arena-u-preset-714 {
+  --u-hue: 282;
+  --u-alpha: 0.31;
+  border-color: hsla(282, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(282, 85%, 55%, 0.31);
+  transition-delay: 160ms;
+}
+.arena-u-preset-715 {
+  --u-hue: 295;
+  --u-alpha: 0.39;
+  border-color: hsla(295, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(295, 85%, 55%, 0.39);
+  transition-delay: 200ms;
+}
+.arena-u-preset-716 {
+  --u-hue: 308;
+  --u-alpha: 0.47;
+  border-color: hsla(308, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(308, 85%, 55%, 0.47);
+  transition-delay: 240ms;
+}
+.arena-u-preset-717 {
+  --u-hue: 321;
+  --u-alpha: 0.55;
+  border-color: hsla(321, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(321, 85%, 55%, 0.55);
+  transition-delay: 280ms;
+}
+.arena-u-preset-718 {
+  --u-hue: 334;
+  --u-alpha: 0.63;
+  border-color: hsla(334, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(334, 85%, 55%, 0.63);
+  transition-delay: 320ms;
+}
+.arena-u-preset-719 {
+  --u-hue: 347;
+  --u-alpha: 0.71;
+  border-color: hsla(347, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(347, 85%, 55%, 0.71);
+  transition-delay: 360ms;
+}
+.arena-u-preset-720 {
+  --u-hue: 0;
+  --u-alpha: 0.15;
+  border-color: hsla(0, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(0, 85%, 55%, 0.15);
+  transition-delay: 0ms;
+}
+.arena-u-preset-721 {
+  --u-hue: 13;
+  --u-alpha: 0.23;
+  border-color: hsla(13, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(13, 85%, 55%, 0.23);
+  transition-delay: 40ms;
+}
+.arena-u-preset-722 {
+  --u-hue: 26;
+  --u-alpha: 0.31;
+  border-color: hsla(26, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(26, 85%, 55%, 0.31);
+  transition-delay: 80ms;
+}
+.arena-u-preset-723 {
+  --u-hue: 39;
+  --u-alpha: 0.39;
+  border-color: hsla(39, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(39, 85%, 55%, 0.39);
+  transition-delay: 120ms;
+}
+.arena-u-preset-724 {
+  --u-hue: 52;
+  --u-alpha: 0.47;
+  border-color: hsla(52, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(52, 85%, 55%, 0.47);
+  transition-delay: 160ms;
+}
+.arena-u-preset-725 {
+  --u-hue: 65;
+  --u-alpha: 0.55;
+  border-color: hsla(65, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(65, 85%, 55%, 0.55);
+  transition-delay: 200ms;
+}
+.arena-u-preset-726 {
+  --u-hue: 78;
+  --u-alpha: 0.63;
+  border-color: hsla(78, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(78, 85%, 55%, 0.63);
+  transition-delay: 240ms;
+}
+.arena-u-preset-727 {
+  --u-hue: 91;
+  --u-alpha: 0.71;
+  border-color: hsla(91, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(91, 85%, 55%, 0.71);
+  transition-delay: 280ms;
+}
+.arena-u-preset-728 {
+  --u-hue: 104;
+  --u-alpha: 0.15;
+  border-color: hsla(104, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(104, 85%, 55%, 0.15);
+  transition-delay: 320ms;
+}
+.arena-u-preset-729 {
+  --u-hue: 117;
+  --u-alpha: 0.23;
+  border-color: hsla(117, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(117, 85%, 55%, 0.23);
+  transition-delay: 360ms;
+}
+.arena-u-preset-730 {
+  --u-hue: 130;
+  --u-alpha: 0.31;
+  border-color: hsla(130, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(130, 85%, 55%, 0.31);
+  transition-delay: 0ms;
+}
+.arena-u-preset-731 {
+  --u-hue: 143;
+  --u-alpha: 0.39;
+  border-color: hsla(143, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(143, 85%, 55%, 0.39);
+  transition-delay: 40ms;
+}
+.arena-u-preset-732 {
+  --u-hue: 156;
+  --u-alpha: 0.47;
+  border-color: hsla(156, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(156, 85%, 55%, 0.47);
+  transition-delay: 80ms;
+}
+.arena-u-preset-733 {
+  --u-hue: 169;
+  --u-alpha: 0.55;
+  border-color: hsla(169, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(169, 85%, 55%, 0.55);
+  transition-delay: 120ms;
+}
+.arena-u-preset-734 {
+  --u-hue: 182;
+  --u-alpha: 0.63;
+  border-color: hsla(182, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(182, 85%, 55%, 0.63);
+  transition-delay: 160ms;
+}
+.arena-u-preset-735 {
+  --u-hue: 195;
+  --u-alpha: 0.71;
+  border-color: hsla(195, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(195, 85%, 55%, 0.71);
+  transition-delay: 200ms;
+}
+.arena-u-preset-736 {
+  --u-hue: 208;
+  --u-alpha: 0.15;
+  border-color: hsla(208, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(208, 85%, 55%, 0.15);
+  transition-delay: 240ms;
+}
+.arena-u-preset-737 {
+  --u-hue: 221;
+  --u-alpha: 0.23;
+  border-color: hsla(221, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(221, 85%, 55%, 0.23);
+  transition-delay: 280ms;
+}
+.arena-u-preset-738 {
+  --u-hue: 234;
+  --u-alpha: 0.31;
+  border-color: hsla(234, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(234, 85%, 55%, 0.31);
+  transition-delay: 320ms;
+}
+.arena-u-preset-739 {
+  --u-hue: 247;
+  --u-alpha: 0.39;
+  border-color: hsla(247, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(247, 85%, 55%, 0.39);
+  transition-delay: 360ms;
+}
+.arena-u-preset-740 {
+  --u-hue: 260;
+  --u-alpha: 0.47;
+  border-color: hsla(260, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(260, 85%, 55%, 0.47);
+  transition-delay: 0ms;
+}
+.arena-u-preset-741 {
+  --u-hue: 273;
+  --u-alpha: 0.55;
+  border-color: hsla(273, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(273, 85%, 55%, 0.55);
+  transition-delay: 40ms;
+}
+.arena-u-preset-742 {
+  --u-hue: 286;
+  --u-alpha: 0.63;
+  border-color: hsla(286, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(286, 85%, 55%, 0.63);
+  transition-delay: 80ms;
+}
+.arena-u-preset-743 {
+  --u-hue: 299;
+  --u-alpha: 0.71;
+  border-color: hsla(299, 80%, 60%, 0.71);
+  box-shadow: 0 0 14px hsla(299, 85%, 55%, 0.71);
+  transition-delay: 120ms;
+}
+.arena-u-preset-744 {
+  --u-hue: 312;
+  --u-alpha: 0.15;
+  border-color: hsla(312, 80%, 60%, 0.15);
+  box-shadow: 0 0 14px hsla(312, 85%, 55%, 0.15);
+  transition-delay: 160ms;
+}
+.arena-u-preset-745 {
+  --u-hue: 325;
+  --u-alpha: 0.23;
+  border-color: hsla(325, 80%, 60%, 0.23);
+  box-shadow: 0 0 14px hsla(325, 85%, 55%, 0.23);
+  transition-delay: 200ms;
+}
+.arena-u-preset-746 {
+  --u-hue: 338;
+  --u-alpha: 0.31;
+  border-color: hsla(338, 80%, 60%, 0.31);
+  box-shadow: 0 0 14px hsla(338, 85%, 55%, 0.31);
+  transition-delay: 240ms;
+}
+.arena-u-preset-747 {
+  --u-hue: 351;
+  --u-alpha: 0.39;
+  border-color: hsla(351, 80%, 60%, 0.39);
+  box-shadow: 0 0 14px hsla(351, 85%, 55%, 0.39);
+  transition-delay: 280ms;
+}
+.arena-u-preset-748 {
+  --u-hue: 4;
+  --u-alpha: 0.47;
+  border-color: hsla(4, 80%, 60%, 0.47);
+  box-shadow: 0 0 14px hsla(4, 85%, 55%, 0.47);
+  transition-delay: 320ms;
+}
+.arena-u-preset-749 {
+  --u-hue: 17;
+  --u-alpha: 0.55;
+  border-color: hsla(17, 80%, 60%, 0.55);
+  box-shadow: 0 0 14px hsla(17, 85%, 55%, 0.55);
+  transition-delay: 360ms;
+}
+.arena-u-preset-750 {
+  --u-hue: 30;
+  --u-alpha: 0.63;
+  border-color: hsla(30, 80%, 60%, 0.63);
+  box-shadow: 0 0 14px hsla(30, 85%, 55%, 0.63);
+  transition-delay: 0ms;
+}
